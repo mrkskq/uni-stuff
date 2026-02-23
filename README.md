@@ -4,7 +4,7 @@
 
 | Предмет | Линкче до предметот | Проект |
 | :---: | :---: | :---: |
-| **VP-25/26** | [![My Skills](https://skillicons.dev/icons?i=java,spring)](https://github.com/mrkskq/Web-Programming) | |
+| **VP-25/26** | [![My Skills](https://skillicons.dev/icons?i=java,spring)](https://github.com/mrkskq/WP-lab) | |
 | **VNP-25/26** | [![My Skills](https://skillicons.dev/icons?i=py)](https://github.com/mrkskq/Introduction-to-Datascience) | |
 | **NVD-25/26** | [![My Skills](https://skillicons.dev/icons?i=js,vue)](https://github.com/mrkskq/Advanced-Web-Design) | |
 | **NP-25/26** | [![My Skills](https://skillicons.dev/icons?i=java)](https://github.com/mrkskq/Advanced-Programming) | |
