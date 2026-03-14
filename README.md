@@ -4,9 +4,12 @@
 
 | Предмет | Линкче до предметот | Проект |
 | :---: | :---: | :---: |
+| **EMT-25/26** | [![My Skills](https://skillicons.dev/icons?i=java,spring,react)](https://github.com/mrkskq/EMC-lab) | |
+| **DNICK-25/26** | [![My Skills](https://skillicons.dev/icons?i=django,py,bootstrap)](https://github.com/mrkskq/Human-Computer-Interaction-Design) | |
+| **IS-25/26** | [![My Skills](https://skillicons.dev/icons?i=cs,dotnet)](https://github.com/mrkskq/Integrated-Systems) | |
 | **VP-25/26** | [![My Skills](https://skillicons.dev/icons?i=java,spring)](https://github.com/mrkskq/WP-lab) | |
 | **VNP-25/26** | [![My Skills](https://skillicons.dev/icons?i=py)](https://github.com/mrkskq/Introduction-to-Datascience) | |
-| **NVD-25/26** | [![My Skills](https://skillicons.dev/icons?i=js,vue)](https://github.com/mrkskq/Advanced-Web-Design) | |
+| **NVD-25/26** | [![My Skills](https://skillicons.dev/icons?i=js,vue)](https://github.com/mrkskq/awd-project) | |
 | **NP-25/26** | [![My Skills](https://skillicons.dev/icons?i=java)](https://github.com/mrkskq/Advanced-Programming) | |
 | **OS-24/25** | [![My Skills](https://skillicons.dev/icons?i=bash,java)](https://github.com/mrkskq/Operating-Systems) | |
 | **IT-24/25** | [![My Skills](https://skillicons.dev/icons?i=cs,dotnet)](https://github.com/mrkskq/Internet-Technologies) | [Проект](https://github.com/mrkskq/Wherenite) |
